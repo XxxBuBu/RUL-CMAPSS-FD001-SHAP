@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "Interpretable RUL Prediction Using Random Forest, XGBoost, and SHAP on NASA C-MAPSS FD001"
+authors:
+  - family-names: Habibi
+    given-names: Iliya
+version: 1.0.0
+date-released: "2026-12-23"
+url: "https://github.com/XxxBuBu/RUL-CMAPSS-FD001-SHAP"
