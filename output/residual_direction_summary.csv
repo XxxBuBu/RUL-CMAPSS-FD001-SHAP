@@ -1,0 +1,5 @@
+Model,Version,Underestimated_engines,Overestimated_engines,Exact_predictions,Underestimation_percent,Overestimation_percent,Mean_residual,Median_residual
+Random Forest,Original,38,62,0,38.0,62.0,3.982622164421741,2.068396244109314
+Random Forest,SHAP-reduced,37,63,0,37.0,63.0,3.895438106182161,2.147165027712167
+XGBoost,Original,39,61,0,39.0,61.0,3.540246566295624,3.71654305458069
+XGBoost,SHAP-reduced,38,62,0,38.0,62.0,3.4834115648269655,4.478782653808594

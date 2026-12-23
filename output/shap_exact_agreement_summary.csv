@@ -1,0 +1,5 @@
+Metric,Value
+Common exact input features,39.0
+Union of exact input features,50.0
+Spearman rank correlation,0.8753799392097265
+Spearman p-value,3.089593683172237e-13

@@ -1,0 +1,3 @@
+Comparison,requested_k,actual_k,common_features,jaccard_similarity
+Top 10,10,10,4,0.25
+Top 20,20,20,12,0.42857142857142855
